@@ -1,0 +1,9 @@
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:100%;
+
+    background: linear-gradient (to left, cyan, pink,rgb(0, 170, 255),rgb(255, 0, 106) );
+
+}
